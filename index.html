@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thomas Lamart — Product Manager, Product Owner, Business Analyst &amp; Chef de Projet SI</title>
+  <meta name="description" content="Portfolio exécutif de Thomas Lamart : Product Manager, Product Owner, Business Analyst & Chef de Projet SI (E-Commerce, Omnicanal, Data & Flux SAP ECC)." />
+  <meta name="theme-color" content="#F7F6F1" />
+
+  <meta property="og:title" content="Thomas Lamart — Product Manager, PO, BA & Chef de Projet SI" />
+  <meta property="og:description" content="8+ ans d’expérience à l'interface métiers/Tech : E-Commerce, Omnicanal, Data & Flux SAP ECC." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thomaslamart.fr" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="./src/js/tailwind.config.js"></script>
+  <link rel="stylesheet" href="./src/css/main.css" />
+</head>
+<body class="bg-bgMain text-inkPrimary selection:bg-accentRed/15 selection:text-inkPrimary">
+
+  <!-- A. HEADER / NAVIGATION -->
+  <header class="glass-header sticky top-0 z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 group shrink-0" aria-label="Thomas Lamart Home">
+        <span class="w-9 h-9 rounded-lg bg-accentRed flex items-center justify-center text-base font-bold text-white tracking-wider group-hover:bg-inkPrimary transition-colors">
+          TL
+        </span>
+        <span class="font-editorial text-xl sm:text-2xl font-semibold tracking-tight text-inkPrimary">
+          Thomas <span class="font-normal text-accentRed">LAMART</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8 text-[13px] font-medium text-inkSecondary tracking-wide">
+        <a href="#positioning" class="nav-link hover:text-inkPrimary transition-colors" data-i18n="nav.positioning">Positionnement</a>
+        <a href="#cases" class="nav-link hover:text-inkPrimary transition-colors" data-i18n="nav.cases">Études de cas</a>
+        <a href="#ecosystem" class="nav-link hover:text-inkPrimary transition-colors" data-i18n="nav.ecosystem">Écosystème</a>
+        <a href="#career" class="nav-link hover:text-inkPrimary transition-colors" data-i18n="nav.career">Parcours</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <div class="inline-flex items-center rounded-full border border-hairline bg-white p-0.5 text-xs font-semibold" role="group" aria-label="Language switcher">
+          <button id="btn-fr" type="button" data-lang="fr" class="lang-btn px-2.5 py-1 rounded-full bg-accentRed text-white transition-all cursor-pointer">
+            FR
+          </button>
+          <button id="btn-en" type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full text-inkSecondary hover:text-inkPrimary transition-all cursor-pointer">
+            EN
+          </button>
+        </div>
+
+        <a id="cvDownloadLink" href="./src/assets/docs/CV-Thomas-Lamart.pdf" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-hairline bg-white text-xs font-medium text-inkSecondary hover:text-inkPrimary hover:border-accentRed transition-all">
+          <svg class="w-3.5 h-3.5 text-accentRed" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span data-i18n="nav.cv">Télécharger CV (PDF)</span>
+        </a>
+
+        <a href="#contact" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-accentRed text-white text-xs font-semibold tracking-wide hover:bg-inkPrimary transition-colors duration-200">
+          <span data-i18n="nav.contact">Me contacter</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- B. HERO SECTION -->
+    <section class="relative pt-14 pb-20 sm:pt-20 sm:pb-28 border-b border-hairline overflow-hidden">
+      <div class="pointer-events-none absolute -top-24 right-0 w-[440px] h-[440px] rounded-full bg-accentRed/[0.05] blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md border border-accentRed/35 bg-white text-[11px] font-semibold tracking-[0.14em] uppercase text-accentRed mb-6">
+              <span class="w-1.5 h-1.5 rounded-full bg-accentRed"></span>
+              <span data-i18n="hero.badge">PRODUCT • DATA • E-COMMERCE</span>
+            </div>
+
+            <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-bold text-inkPrimary leading-[0.98] tracking-tight mb-6" data-i18n="hero.title">
+              Faire avancer les produits complexes.
+            </h1>
+
+            <p class="text-base sm:text-[17px] text-inkSecondary leading-relaxed max-w-3xl mb-9 font-normal" data-i18n="hero.subtitle">
+              8+ ans à la croisée des métiers et de la tech. Je transforme les enjeux e-commerce, omnicanaux et SI en expériences fiables, soutenues par la donnée (SAP ECC, PIM, CRM, WMS).
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 mb-12">
+              <a href="#cases" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-lg bg-accentRed text-white text-sm font-semibold tracking-wide hover:bg-inkPrimary transition-all duration-200 shadow-editorial">
+                <span data-i18n="hero.ctaPrimary">Découvrir mes réalisations</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border border-inkPrimary/20 bg-white text-inkPrimary text-sm font-semibold tracking-wide hover:border-accentRed hover:text-accentRed transition-all duration-200">
+                <span data-i18n="hero.ctaSecondary">Prendre contact</span>
+              </a>
+            </div>
+
+            <div id="hero-kpis" class="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-8 border-t border-hairline"></div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col items-center lg:items-end">
+            <div class="profile-card w-full max-w-md bg-cardBg border border-hairline rounded-2xl p-3 sm:p-4 shadow-editorial">
+              <div class="flex items-center justify-between gap-2 px-2 pt-1 pb-3">
+                <span class="text-[11px] uppercase tracking-[0.14em] font-semibold text-inkSecondary" data-i18n="hero.cardLabel">Profil Exécutif</span>
+                <span class="profile-status inline-flex items-center gap-1.5 text-[11px] font-medium text-inkSecondary">
+                  <span data-i18n="hero.cardStatus">Disponible • Annecy / Genève</span>
+                </span>
+              </div>
+
+              <div class="profile-image relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-bgAlt">
+                <img src="./src/assets/img/portrait.jpeg" alt="Portrait de Thomas Lamart" class="h-full w-full object-cover object-[center_38%]" />
+                <span class="profile-monogram" aria-hidden="true">TL</span>
+              </div>
+
+              <div class="px-2 pt-4 pb-2">
+                <h2 class="font-editorial text-2xl font-bold text-inkPrimary">Thomas Lamart</h2>
+                <p class="text-xs text-inkSecondary mt-1 leading-relaxed" data-i18n="hero.cardRole">
+                  E-Commerce • Omnicanal • Data &amp; Flux SAP ECC
+                </p>
+                <div class="mt-4 pt-4 border-t border-hairline/70 flex items-center justify-between text-[11px] text-inkSecondary">
+                  <span>Annecy • Genève</span>
+                  <span class="font-medium text-inkPrimary">thomaslamart.fr</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. MA PROPOSITION DE VALEUR -->
+    <section id="positioning" class="py-20 sm:py-28 border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-3xl mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-accentRed mb-3" data-i18n="pillars.eyebrow">
+            Proposition de Valeur
+          </p>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.6rem] font-bold text-inkPrimary leading-tight" data-i18n="pillars.title">
+            Une double culture : exigence de l'expérience client et rigueur de l'architecture des flux.
+          </h2>
+        </div>
+
+        <div id="pillars-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8"></div>
+      </div>
+    </section>
+
+    <!-- D. ÉTUDES DE CAS -->
+    <section id="cases" class="py-20 sm:py-28 border-b border-hairline bg-bgAlt/60">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+          <div>
+            <p class="text-xs uppercase tracking-[0.16em] font-semibold text-accentRed mb-3" data-i18n="cases.eyebrow">
+              Réalisations &amp; Impact Mesurable
+            </p>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.6rem] font-semibold text-inkPrimary" data-i18n="cases.title">
+              Études de cas sélectionnées
+            </h2>
+          </div>
+          <p class="text-sm text-inkSecondary max-w-md" data-i18n="cases.subtitle">
+            Cliquez sur une étude de cas pour consulter le détail complet : Contexte, Défi, Actions menées et Impact business/SI.
+          </p>
+        </div>
+
+        <div id="cases-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8"></div>
+      </div>
+    </section>
+
+    <!-- E. ÉCOSYSTÈME & SAVOIR-FAIRE -->
+    <section id="ecosystem" class="py-20 sm:py-28 border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-3xl mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-accentRed mb-3" data-i18n="eco.eyebrow">
+            Architecture &amp; Stack Métier
+          </p>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.6rem] font-semibold text-inkPrimary" data-i18n="eco.title">
+            Écosystème &amp; Savoir-Faire
+          </h2>
+        </div>
+
+        <div id="ecosystem-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- F. PARCOURS PROFESSIONNEL -->
+    <section id="career" class="py-20 sm:py-28 border-b border-hairline bg-bgAlt/60">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-3xl mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-accentRed mb-3" data-i18n="career.eyebrow">
+            Trajectoire
+          </p>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.6rem] font-semibold text-inkPrimary" data-i18n="career.title">
+            Parcours Professionnel
+          </h2>
+        </div>
+
+        <div id="career-timeline" class="relative pl-6 sm:pl-10 border-l border-accentRed/40 space-y-12 max-w-4xl"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- G. FOOTER / SECTION CONTACT -->
+  <footer id="contact" class="py-20 sm:py-24 bg-accentNavy text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pb-14 border-b border-white/15">
+        <div class="lg:col-span-7">
+          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#F5B4AA] mb-3" data-i18n="footer.eyebrow">
+            Contact &amp; Disponibilité
+          </p>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight mb-4" data-i18n="footer.title">
+            Échangeons autour de vos enjeux E-commerce, Omnicanal &amp; Projets SI.
+          </h2>
+          <p class="text-sm sm:text-base text-white/75 leading-relaxed max-w-2xl" data-i18n="footer.subtitle">
+            Basé à Annecy — Disponible à Annecy et Genève.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-3.5">
+          <div class="flex flex-wrap items-center gap-2.5 bg-white/5 border border-white/15 rounded-2xl p-3.5">
+            <a href="mailto:contact@thomaslamart.fr" class="flex-1 min-w-[180px] text-sm font-medium text-white hover:text-[#F5B4AA] transition-colors">
+              contact@thomaslamart.fr
+            </a>
+            <button id="copyEmailBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-accentRed text-white text-xs font-semibold hover:bg-[#B63D2B] transition-colors cursor-pointer">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span data-i18n="footer.copyBtn">Copier l'email</span>
+            </button>
+          </div>
+
+          <a href="https://www.linkedin.com/in/thomaslamart/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/5 border border-white/15 hover:border-[#F5B4AA]/60 text-sm font-medium text-white transition-all group">
+            <span class="inline-flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#F5B4AA]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+              </svg>
+              <span>LinkedIn — /in/thomaslamart</span>
+            </span>
+            <span class="text-xs text-white/60 group-hover:text-[#F5B4AA] transition-colors">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+        <div>© <span id="year">2026</span> Thomas Lamart — <span data-i18n="footer.rights">Tous droits réservés.</span></div>
+        <div class="flex items-center gap-4">
+          <span>Annecy • Genève</span>
+          <span>•</span>
+          <span>thomaslamart.fr</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div id="caseModal" class="fixed inset-0 z-50 invisible opacity-0 flex items-center justify-center p-4 sm:p-6 bg-black/55 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel bg-cardBg border border-hairline rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-9 shadow-2xl relative">
+      <button id="closeModalBtn" type="button" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full border border-hairline bg-bgMain flex items-center justify-center text-inkSecondary hover:text-inkPrimary hover:border-accentRed transition-colors cursor-pointer">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div id="modalTags" class="flex flex-wrap gap-2 mb-4 pr-10"></div>
+      <h3 id="modalTitle" class="font-editorial text-2xl sm:text-3xl font-semibold text-inkPrimary mb-6 leading-snug"></h3>
+
+      <div class="space-y-5 text-sm leading-relaxed">
+        <div class="p-4 rounded-2xl bg-bgMain border border-hairline">
+          <h4 id="modalLabelContext" class="text-xs uppercase tracking-[0.14em] font-semibold text-accentRed mb-1.5">Contexte</h4>
+          <p id="modalContext" class="text-inkSecondary"></p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-bgMain border border-hairline">
+          <h4 id="modalLabelChallenge" class="text-xs uppercase tracking-[0.14em] font-semibold text-accentRed mb-1.5">Défi</h4>
+          <p id="modalChallenge" class="text-inkSecondary"></p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-bgMain border border-hairline">
+          <h4 id="modalLabelActions" class="text-xs uppercase tracking-[0.14em] font-semibold text-accentRed mb-1.5">Actions</h4>
+          <p id="modalActions" class="text-inkSecondary"></p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-accentNavy text-white">
+          <h4 id="modalLabelImpact" class="text-xs uppercase tracking-[0.14em] font-semibold text-[#F5B4AA] mb-1.5">Impact</h4>
+          <p id="modalImpact" class="text-white/90 font-medium"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300 bg-accentNavy text-white border border-accentRed/50 px-4 py-3 rounded-2xl shadow-xl flex items-center gap-2.5 text-xs sm:text-sm font-medium">
+    <span class="w-2 h-2 rounded-full bg-accentRed"></span>
+    <span id="toastMessage">Email copié !</span>
+  </div>
+
+  <script type="module" src="./src/js/app.js"></script>
+</body>
+</html>

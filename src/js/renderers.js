@@ -33,7 +33,7 @@ export function renderValuePillars(lang) {
   container.innerHTML = VALUE_PILLARS[lang]
     .map(
       (pillar) => `
-      <article class="reveal is-visible bg-cardBg border border-hairline rounded-2xl p-7 sm:p-8 flex flex-col justify-between hover:border-accentRed/50 transition-all shadow-editorial">
+      <article class="reveal is-visible bg-cardBg border border-hairline rounded-2xl p-5 sm:p-8 flex flex-col justify-between hover:border-accentRed/50 transition-all shadow-editorial">
         <div>
           <div class="w-11 h-11 rounded-xl bg-bgMain border border-hairline flex items-center justify-center text-accentRed font-editorial text-xl font-semibold mb-6">
             ${pillar.number}
@@ -61,7 +61,7 @@ export function renderCaseStudies(lang, readMoreLabel, onOpenModal) {
   container.innerHTML = CASE_STUDIES[lang]
     .map(
       (item) => `
-      <article class="case-card reveal is-visible bg-cardBg border border-hairline rounded-2xl p-7 sm:p-8 flex flex-col justify-between shadow-editorial">
+      <article class="case-card reveal is-visible bg-cardBg border border-hairline rounded-2xl p-5 sm:p-8 flex flex-col justify-between shadow-editorial">
         <div>
           <div class="flex items-center justify-between gap-3 mb-4">
             <span class="font-editorial text-2xl font-semibold text-accentRed">${item.index}</span>
@@ -118,7 +118,7 @@ export function renderEcosystem(lang) {
   container.innerHTML = ECOSYSTEM_BLOCKS[lang]
     .map(
       (block) => `
-      <div class="${block.span} reveal is-visible bg-cardBg border border-hairline rounded-2xl p-7 sm:p-8 hover:border-accentRed/45 transition-colors shadow-editorial">
+      <div class="${block.span} reveal is-visible bg-cardBg border border-hairline rounded-2xl p-5 sm:p-8 hover:border-accentRed/45 transition-colors shadow-editorial">
         <div class="flex items-center justify-between mb-4">
           <span class="text-[11px] uppercase tracking-[0.14em] font-semibold text-accentRed">${block.eyebrow}</span>
           <span class="text-xs text-inkSecondary font-medium">${block.meta}</span>
@@ -144,7 +144,7 @@ export function renderCareerTimeline(lang) {
       (role) => `
       <div class="relative reveal is-visible">
         <span class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-3.5 h-3.5 rounded-full ${role.dotStyle} ring-4 ring-bgMain"></span>
-        <div class="bg-cardBg border border-hairline rounded-2xl p-6 sm:p-8 shadow-editorial">
+        <div class="bg-cardBg border border-hairline rounded-2xl p-5 sm:p-8 shadow-editorial">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
             <span class="text-xs font-semibold uppercase tracking-[0.14em] text-accentRed">${role.period}</span>
             <span class="text-xs text-inkSecondary font-medium">${role.company}</span>

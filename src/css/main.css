@@ -30,6 +30,50 @@ body {
   border-bottom: 1px solid rgba(217, 222, 216, 0.9);
 }
 
+.language-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.lang-btn {
+  display: inline-flex;
+  min-width: 38px;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--ink-secondary);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-btn[aria-pressed='true'] {
+  background: var(--ink-primary);
+  color: #fff;
+}
+
+.lang-btn:not([aria-pressed='true']):hover {
+  background: var(--bg-alt);
+  color: var(--ink-primary);
+}
+
+.lang-btn:focus-visible {
+  outline: 2px solid var(--accent-red);
+  outline-offset: 2px;
+}
+
 .nav-link {
   position: relative;
 }
@@ -97,6 +141,7 @@ body {
   border-radius: 50%;
   background: var(--accent-red);
   content: '';
+  flex: 0 0 7px;
 }
 
 #hero-kpis > div {
@@ -138,6 +183,58 @@ body {
 
 #caseModal.open .modal-panel {
   transform: translateY(0) scale(1);
+}
+
+@media (max-width: 639px) {
+  #hero-kpis > div {
+    padding: 14px;
+  }
+
+  #hero-kpis > div:last-child {
+    grid-column: 1 / -1;
+  }
+
+  #hero-kpis > div > div {
+    font-size: 1.75rem;
+    line-height: 1.2;
+  }
+
+  .lang-btn {
+    min-width: 44px;
+    min-height: 2.75rem;
+  }
+
+  #toast {
+    right: 1rem;
+    bottom: 1rem;
+    left: 1rem;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 360px) {
+  header > div {
+    gap: 0.25rem;
+  }
+
+  header > div > a:first-child > span:last-child {
+    font-size: 0.875rem;
+  }
+
+  header .language-switcher {
+    gap: 0;
+  }
+
+  header .lang-btn {
+    min-width: 44px;
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  header a[href="#contact"] {
+    padding-right: 0.375rem;
+    padding-left: 0.375rem;
+  }
 }
 
 ::-webkit-scrollbar {

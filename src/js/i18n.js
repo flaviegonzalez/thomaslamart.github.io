@@ -43,10 +43,7 @@ export class I18nManager {
 
   updateSwitcherButtons() {
     document.querySelectorAll('.lang-btn').forEach((btn) => {
-      const isActive = btn.dataset.lang === this.lang;
-      btn.className = isActive
-        ? 'lang-btn px-2.5 py-1 rounded-full bg-accentRed text-white transition-all cursor-pointer'
-        : 'lang-btn px-2.5 py-1 rounded-full text-inkSecondary hover:text-inkPrimary transition-all cursor-pointer';
+      btn.setAttribute('aria-pressed', String(btn.dataset.lang === this.lang));
     });
   }
 }

@@ -36,12 +36,9 @@
 
   <!-- A. HEADER / NAVIGATION -->
   <header class="glass-header sticky top-0 z-40 transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
-      <a href="#" class="flex items-center gap-3 group shrink-0" aria-label="Thomas Lamart Home">
-        <span class="w-9 h-9 rounded-lg bg-accentRed flex items-center justify-center text-base font-bold text-white tracking-wider group-hover:bg-inkPrimary transition-colors">
-          TL
-        </span>
-        <span class="font-editorial text-xl sm:text-2xl font-semibold tracking-tight text-inkPrimary">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+      <a href="#" class="flex items-center group shrink-0" aria-label="Thomas Lamart Home">
+        <span class="font-editorial text-[17px] sm:text-xl font-semibold tracking-tight text-inkPrimary">
           Thomas <span class="font-normal text-accentRed">LAMART</span>
         </span>
       </a>
@@ -53,12 +50,12 @@
         <a href="#career" class="nav-link hover:text-inkPrimary transition-colors" data-i18n="nav.career">Parcours</a>
       </nav>
 
-      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-        <div class="inline-flex items-center rounded-full border border-hairline bg-white p-0.5 text-xs font-semibold" role="group" aria-label="Language switcher">
-          <button id="btn-fr" type="button" data-lang="fr" class="lang-btn px-2.5 py-1 rounded-full bg-accentRed text-white transition-all cursor-pointer">
+      <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+        <div class="language-switcher" role="group" aria-label="Language">
+          <button id="btn-fr" type="button" data-lang="fr" aria-pressed="true" class="lang-btn">
             FR
           </button>
-          <button id="btn-en" type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full text-inkSecondary hover:text-inkPrimary transition-all cursor-pointer">
+          <button id="btn-en" type="button" data-lang="en" aria-pressed="false" class="lang-btn">
             EN
           </button>
         </div>
@@ -70,8 +67,9 @@
           <span data-i18n="nav.cv">Télécharger CV (PDF)</span>
         </a>
 
-        <a href="#contact" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-accentRed text-white text-xs font-semibold tracking-wide hover:bg-inkPrimary transition-colors duration-200">
-          <span data-i18n="nav.contact">Me contacter</span>
+        <a href="#contact" class="inline-flex min-h-11 items-center justify-center px-2.5 sm:px-4 py-2 rounded-lg bg-accentRed text-white text-xs font-semibold tracking-wide whitespace-nowrap hover:bg-inkPrimary transition-colors duration-200">
+          <span class="sm:hidden">Contact</span>
+          <span class="hidden sm:inline" data-i18n="nav.contact">Me contacter</span>
         </a>
       </div>
     </div>
@@ -79,11 +77,11 @@
 
   <main>
     <!-- B. HERO SECTION -->
-    <section class="relative pt-14 pb-20 sm:pt-20 sm:pb-28 border-b border-hairline overflow-hidden">
+    <section class="relative pt-12 pb-14 sm:pt-20 sm:pb-28 border-b border-hairline overflow-hidden">
       <div class="pointer-events-none absolute -top-24 right-0 w-[440px] h-[440px] rounded-full bg-accentRed/[0.05] blur-3xl"></div>
 
       <div class="max-w-7xl mx-auto px-5 sm:px-8 relative">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-10 items-center">
           <div class="lg:col-span-7">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md border border-accentRed/35 bg-white text-[11px] font-semibold tracking-[0.14em] uppercase text-accentRed mb-6">
               <span class="w-1.5 h-1.5 rounded-full bg-accentRed"></span>
@@ -98,19 +96,19 @@
               8+ ans à la croisée des métiers et de la tech. Je transforme les enjeux e-commerce, omnicanaux et SI en expériences fiables, soutenues par la donnée (SAP ECC, PIM, CRM, WMS).
             </p>
 
-            <div class="flex flex-wrap items-center gap-4 mb-12">
-              <a href="#cases" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-lg bg-accentRed text-white text-sm font-semibold tracking-wide hover:bg-inkPrimary transition-all duration-200 shadow-editorial">
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-8 sm:mb-12">
+              <a href="#cases" class="inline-flex min-h-11 items-center gap-2.5 px-4 sm:px-6 py-3.5 rounded-lg bg-accentRed text-white text-sm font-semibold tracking-wide hover:bg-inkPrimary transition-all duration-200 shadow-editorial">
                 <span data-i18n="hero.ctaPrimary">Découvrir mes réalisations</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </a>
-              <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border border-inkPrimary/20 bg-white text-inkPrimary text-sm font-semibold tracking-wide hover:border-accentRed hover:text-accentRed transition-all duration-200">
+              <a href="#contact" class="inline-flex min-h-11 items-center gap-2 px-4 sm:px-6 py-3.5 rounded-lg border border-inkPrimary/20 bg-white text-inkPrimary text-sm font-semibold tracking-wide hover:border-accentRed hover:text-accentRed transition-all duration-200">
                 <span data-i18n="hero.ctaSecondary">Prendre contact</span>
               </a>
             </div>
 
-            <div id="hero-kpis" class="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-8 border-t border-hairline"></div>
+            <div id="hero-kpis" class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-5 pt-6 sm:pt-8 border-t border-hairline"></div>
           </div>
 
           <div class="lg:col-span-5 flex flex-col items-center lg:items-end">
@@ -144,9 +142,9 @@
     </section>
 
     <!-- C. MA PROPOSITION DE VALEUR -->
-    <section id="positioning" class="py-20 sm:py-28 border-b border-hairline">
+    <section id="positioning" class="py-14 sm:py-28 border-b border-hairline">
       <div class="max-w-7xl mx-auto px-5 sm:px-8">
-        <div class="max-w-3xl mb-14 reveal">
+        <div class="max-w-3xl mb-8 sm:mb-14 reveal">
           <p class="text-xs uppercase tracking-[0.16em] font-semibold text-accentRed mb-3" data-i18n="pillars.eyebrow">
             Proposition de Valeur
           </p>
@@ -160,9 +158,9 @@
     </section>
 
     <!-- D. ÉTUDES DE CAS -->
-    <section id="cases" class="py-20 sm:py-28 border-b border-hairline bg-bgAlt/60">
+    <section id="cases" class="py-14 sm:py-28 border-b border-hairline bg-bgAlt/60">
       <div class="max-w-7xl mx-auto px-5 sm:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-8 sm:mb-14 reveal">
           <div>
             <p class="text-xs uppercase tracking-[0.16em] font-semibold text-accentRed mb-3" data-i18n="cases.eyebrow">
               Réalisations &amp; Impact Mesurable
@@ -181,9 +179,9 @@
     </section>
 
     <!-- E. ÉCOSYSTÈME & SAVOIR-FAIRE -->
-    <section id="ecosystem" class="py-20 sm:py-28 border-b border-hairline">
+    <section id="ecosystem" class="py-14 sm:py-28 border-b border-hairline">
       <div class="max-w-7xl mx-auto px-5 sm:px-8">
-        <div class="max-w-3xl mb-14 reveal">
+        <div class="max-w-3xl mb-8 sm:mb-14 reveal">
           <p class="text-xs uppercase tracking-[0.16em] font-semibold text-accentRed mb-3" data-i18n="eco.eyebrow">
             Architecture &amp; Stack Métier
           </p>
@@ -197,9 +195,9 @@
     </section>
 
     <!-- F. PARCOURS PROFESSIONNEL -->
-    <section id="career" class="py-20 sm:py-28 border-b border-hairline bg-bgAlt/60">
+    <section id="career" class="py-14 sm:py-28 border-b border-hairline bg-bgAlt/60">
       <div class="max-w-7xl mx-auto px-5 sm:px-8">
-        <div class="max-w-3xl mb-14 reveal">
+        <div class="max-w-3xl mb-8 sm:mb-14 reveal">
           <p class="text-xs uppercase tracking-[0.16em] font-semibold text-accentRed mb-3" data-i18n="career.eyebrow">
             Trajectoire
           </p>
@@ -208,15 +206,15 @@
           </h2>
         </div>
 
-        <div id="career-timeline" class="relative pl-6 sm:pl-10 border-l border-accentRed/40 space-y-12 max-w-4xl"></div>
+        <div id="career-timeline" class="relative pl-6 sm:pl-10 border-l border-accentRed/40 space-y-8 sm:space-y-12 max-w-4xl"></div>
       </div>
     </section>
   </main>
 
   <!-- G. FOOTER / SECTION CONTACT -->
-  <footer id="contact" class="py-20 sm:py-24 bg-accentNavy text-white">
+  <footer id="contact" class="py-14 sm:py-24 bg-accentNavy text-white">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pb-14 border-b border-white/15">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center pb-10 sm:pb-14 border-b border-white/15">
         <div class="lg:col-span-7">
           <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#F5B4AA] mb-3" data-i18n="footer.eyebrow">
             Contact &amp; Disponibilité
@@ -254,7 +252,7 @@
         </div>
       </div>
 
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+      <div class="pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
         <div>© <span id="year">2026</span> Thomas Lamart — <span data-i18n="footer.rights">Tous droits réservés.</span></div>
         <div class="flex items-center gap-4">
           <span>Annecy • Genève</span>
@@ -267,7 +265,7 @@
 
   <!-- CASE STUDY MODAL -->
   <div id="caseModal" class="fixed inset-0 z-50 invisible opacity-0 flex items-center justify-center p-4 sm:p-6 bg-black/55 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-panel bg-cardBg border border-hairline rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-9 shadow-2xl relative">
+    <div class="modal-panel bg-cardBg border border-hairline rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-5 sm:p-9 shadow-2xl relative">
       <button id="closeModalBtn" type="button" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full border border-hairline bg-bgMain flex items-center justify-center text-inkSecondary hover:text-inkPrimary hover:border-accentRed transition-colors cursor-pointer">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />

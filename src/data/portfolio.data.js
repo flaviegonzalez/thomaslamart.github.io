@@ -156,7 +156,7 @@ export const VALUE_PILLARS = {
       number: '02',
       title: 'Maîtrise de la Donnée Produit & des Flux Temps Réel (SAP ECC / PIM)',
       description:
-        'Expertise opérationnelle sur les flux synchrones et asynchrones (OrderSimulate, stocks temps réel via APIM, XML/API) reliant SAP ECC, le PIM (Akeneo), le Front (Hybris / GOOT) et les interfaces CRM / WMS.',
+        'Expertise opérationnelle sur les flux synchrones et asynchrones (OrderSimulate, stocks temps réel via APIM et middlewares, XML/API) reliant SAP ECC, le PIM (Akeneo), le Front (Hybris / GOOT) et les interfaces CRM / WMS.',
       footerTag: 'SAP ECC • Akeneo • APIM',
     },
     {
@@ -179,7 +179,7 @@ export const VALUE_PILLARS = {
       number: '02',
       title: 'Product Data Mastery & Real-Time Flows (SAP ECC / PIM)',
       description:
-        'Hands-on expertise in synchronous and asynchronous flows (OrderSimulate, real-time stock via APIM, XML/API) connecting SAP ECC, PIM (Akeneo), Front (Hybris / GOOT), and CRM / WMS interfaces.',
+        'Hands-on expertise in synchronous and asynchronous flows (OrderSimulate, real-time stock via APIM and middleware, XML/API) connecting SAP ECC, PIM (Akeneo), Front (Hybris / GOOT), and CRM / WMS interfaces.',
       footerTag: 'SAP ECC • Akeneo • APIM',
     },
     {

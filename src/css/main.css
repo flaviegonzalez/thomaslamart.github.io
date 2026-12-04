@@ -1,12 +1,12 @@
 :root {
-  --bg-main: #F7F6F1;
-  --bg-alt: #EFF0EA;
+  --bg-main: #F5F5F0;
+  --bg-alt: #E6D8C3;
   --card-bg: #FFFFFF;
-  --ink-primary: #17251F;
-  --ink-secondary: #59615D;
-  --accent-red: #D34A35;
-  --accent-navy: #17251F;
-  --border-subtle: #D9DED8;
+  --ink-primary: #24332A;
+  --ink-secondary: #5C6359;
+  --accent-red: #5D866C;
+  --accent-navy: #24332A;
+  --border-subtle: #DCCFBE;
   --transition-editorial: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -24,10 +24,10 @@ body {
 }
 
 .glass-header {
-  background: rgba(247, 246, 241, 0.92);
+  background: rgba(245, 245, 240, 0.92);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(217, 222, 216, 0.9);
+  border-bottom: 1px solid rgba(220, 207, 190, 0.9);
 }
 
 .language-switcher {
@@ -108,33 +108,6 @@ body {
   position: relative;
 }
 
-.profile-image::after {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  width: 68px;
-  height: 68px;
-  border: 1px solid rgba(255, 255, 255, 0.85);
-  border-radius: 50%;
-  content: '';
-  pointer-events: none;
-}
-
-.profile-monogram {
-  position: absolute;
-  right: 12px;
-  bottom: 12px;
-  display: grid;
-  width: 50px;
-  height: 50px;
-  place-items: center;
-  background: var(--accent-red);
-  color: #fff;
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: -0.06em;
-}
-
 .profile-status::before {
   width: 7px;
   height: 7px;
@@ -163,8 +136,8 @@ body {
 
 .case-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 18px 34px -18px rgba(23, 37, 31, 0.28);
-  border-color: #E3A99F;
+  box-shadow: 0 18px 34px -18px rgba(36, 51, 42, 0.28);
+  border-color: #C2A68C;
 }
 
 #caseModal {
@@ -246,7 +219,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #C9CEC8;
+  background: #C2A68C;
   border-radius: 9999px;
 }
 

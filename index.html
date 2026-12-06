@@ -208,9 +208,98 @@
         <div id="career-timeline" class="relative pl-6 sm:pl-10 border-l border-accentRed/40 space-y-8 sm:space-y-12 max-w-4xl"></div>
       </div>
     </section>
+    <!-- G. HORS DU BUREAU -->
+    <section id="hobbies" class="py-14 sm:py-28 border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-3xl mb-8 sm:mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-accentRed mb-3" data-i18n="hobbies.eyebrow">
+            Hors du bureau
+          </p>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.6rem] font-semibold text-inkPrimary" data-i18n="hobbies.title">
+            Ce qui me fait avancer en dehors des projets.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <!-- Échecs + Elo live -->
+          <article class="hobby-card md:col-span-2 bg-cardBg border border-hairline rounded-2xl p-5 sm:p-7 flex flex-col md:flex-row md:items-stretch gap-6 md:gap-10 shadow-editorial">
+            <div class="flex-1 flex flex-col">
+              <div class="hobby-icon" aria-hidden="true">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <circle cx="12" cy="6" r="2.6" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.5 10.5h5M10 10.5c0 3-1.5 5-2.5 6.5h9c-1-1.5-2.5-3.5-2.5-6.5M6.5 20h11" />
+                </svg>
+              </div>
+              <h3 class="font-editorial text-2xl font-semibold text-inkPrimary mb-3" data-i18n="hobbies.chess.title">Échecs</h3>
+              <p class="text-sm text-inkSecondary leading-relaxed mb-6" data-i18n="hobbies.chess.desc">
+                Joueur régulier sur chess.com.
+              </p>
+              <a href="https://www.chess.com/member/l-am-art" target="_blank" rel="noopener noreferrer" class="hobby-link mt-auto">
+                <span data-i18n="hobbies.chess.link">Voir mon profil chess.com</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div id="chessElo" class="chess-live md:w-[340px] lg:w-[380px] shrink-0" data-state="loading" aria-live="polite">
+              <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 mb-1.5">
+                <span class="text-[11px] uppercase tracking-[0.14em] font-semibold text-inkSecondary" data-i18n="hobbies.chess.label">Elo rapide</span>
+                <span class="live-badge">
+                  <span class="live-dot" aria-hidden="true"></span>
+                  <span data-i18n="hobbies.chess.live">En direct</span>
+                </span>
+              </div>
+              <div class="font-editorial text-5xl lg:text-6xl font-semibold text-inkPrimary">
+                <span id="chessEloValue">····</span>
+              </div>
+              <p class="chess-meta text-[11px] text-inkSecondary mt-2 leading-snug">
+                <span class="chess-meta-ok"><span data-i18n="hobbies.chess.source">Lu en temps réel depuis l'API publique chess.com</span> · <span data-i18n="hobbies.chess.updated">Mis à jour à</span> <span id="chessEloTime">--:--</span></span>
+                <span class="chess-meta-error" data-i18n="hobbies.chess.error">Données momentanément indisponibles</span>
+              </p>
+            </div>
+          </article>
+
+          <!-- Trail -->
+          <article class="hobby-card bg-cardBg border border-hairline rounded-2xl p-5 sm:p-7 flex flex-col shadow-editorial">
+            <div class="hobby-icon" aria-hidden="true">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 19l6-10 4 6 2.5-3.5L21 19H3z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7.6 11.4l1.4 1.1 1.3-1.2" />
+              </svg>
+            </div>
+            <h3 class="font-editorial text-2xl font-semibold text-inkPrimary mb-3" data-i18n="hobbies.trail.title">Trail</h3>
+            <p class="text-sm text-inkSecondary leading-relaxed mb-6" data-i18n="hobbies.trail.desc">
+              Sentiers et dénivelé autour d'Annecy.
+            </p>
+            <a href="https://www.strava.com/athletes/199996778" target="_blank" rel="noopener noreferrer" class="hobby-link mt-auto">
+              <span data-i18n="hobbies.trail.link">Suivre mes sorties sur Strava</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <!-- Musique -->
+          <article class="hobby-card bg-cardBg border border-hairline rounded-2xl p-5 sm:p-7 flex flex-col shadow-editorial">
+            <div class="hobby-icon" aria-hidden="true">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 18V6l11-2v12" />
+                <circle cx="6.5" cy="18" r="2.5" />
+                <circle cx="17.5" cy="16" r="2.5" />
+              </svg>
+            </div>
+            <h3 class="font-editorial text-2xl font-semibold text-inkPrimary mb-3" data-i18n="hobbies.music.title">Musique</h3>
+            <p class="text-sm text-inkSecondary leading-relaxed mb-6" data-i18n="hobbies.music.desc">
+              Mes playlists du moment sont sur Spotify.
+            </p>
+            <a href="https://open.spotify.com/user/yo72ozf49ramgm3i0zcpttfvl" target="_blank" rel="noopener noreferrer" class="hobby-link mt-auto">
+              <span data-i18n="hobbies.music.link">Écouter sur Spotify</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- G. FOOTER / SECTION CONTACT -->
+  <!-- H. FOOTER / SECTION CONTACT -->
   <footer id="contact" class="py-14 sm:py-24 bg-accentNavy text-white">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center pb-10 sm:pb-14 border-b border-white/15">

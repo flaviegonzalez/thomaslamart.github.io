@@ -5,6 +5,10 @@ export const SITE_CONFIG = {
   domain: 'thomaslamart.fr',
   location: 'Annecy • Genève',
   cvPath: './src/assets/docs/CV-Thomas-Lamart.pdf',
+  chessUsername: 'l-am-art',
+  chessProfile: 'https://www.chess.com/member/l-am-art',
+  strava: 'https://www.strava.com/athletes/199996778',
+  spotify: 'https://open.spotify.com/user/yo72ozf49ramgm3i0zcpttfvl',
 };
 
 export const UI_STRINGS = {
@@ -46,6 +50,23 @@ export const UI_STRINGS = {
 
     'career.eyebrow': 'Trajectoire',
     'career.title': 'Parcours Professionnel',
+
+    'hobbies.eyebrow': 'Hors du bureau',
+    'hobbies.title': 'Ce qui me fait avancer en dehors des projets.',
+    'hobbies.chess.title': 'Échecs',
+    'hobbies.chess.desc': "Joueur régulier sur chess.com.",
+    'hobbies.chess.label': 'Elo rapide',
+    'hobbies.chess.live': 'En direct',
+    'hobbies.chess.source': "Lu en temps réel depuis l'API publique chess.com",
+    'hobbies.chess.updated': 'Mis à jour à',
+    'hobbies.chess.error': 'Données momentanément indisponibles',
+    'hobbies.chess.link': 'Voir mon profil chess.com',
+    'hobbies.trail.title': 'Trail',
+    'hobbies.trail.desc': "Sentiers et dénivelé autour d'Annecy.",
+    'hobbies.trail.link': 'Suivre mes sorties sur Strava',
+    'hobbies.music.title': 'Musique',
+    'hobbies.music.desc': 'Mes playlists du moment sont sur Spotify.',
+    'hobbies.music.link': 'Écouter sur Spotify',
 
     'footer.eyebrow': 'Contact & Disponibilité',
     'footer.title': 'Échangeons autour de vos enjeux E-commerce, Omnicanal & Projets SI.',
@@ -94,6 +115,23 @@ export const UI_STRINGS = {
 
     'career.eyebrow': 'Career Path',
     'career.title': 'Professional Experience',
+
+    'hobbies.eyebrow': 'Beyond work',
+    'hobbies.title': 'What keeps me moving outside of projects.',
+    'hobbies.chess.title': 'Chess',
+    'hobbies.chess.desc': 'Regular player on chess.com.',
+    'hobbies.chess.label': 'Rapid Elo',
+    'hobbies.chess.live': 'Live',
+    'hobbies.chess.source': 'Fetched in real time from the chess.com public API',
+    'hobbies.chess.updated': 'Updated at',
+    'hobbies.chess.error': 'Data temporarily unavailable',
+    'hobbies.chess.link': 'See my chess.com profile',
+    'hobbies.trail.title': 'Trail running',
+    'hobbies.trail.desc': 'Trails and elevation around Annecy.',
+    'hobbies.trail.link': 'Follow my runs on Strava',
+    'hobbies.music.title': 'Music',
+    'hobbies.music.desc': 'My current playlists are on Spotify.',
+    'hobbies.music.link': 'Listen on Spotify',
 
     'footer.eyebrow': 'Contact & Availability',
     'footer.title': 'Let’s discuss your E-Commerce, Omnichannel & IT challenges.',

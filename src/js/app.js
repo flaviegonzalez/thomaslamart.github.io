@@ -9,6 +9,7 @@ import {
   renderCareerTimeline,
 } from './renderers.js';
 import { showToast, copyToClipboard, initScrollReveal } from './utils.js';
+import { initChessElo } from './chess.js';
 
 class PortfolioApp {
   constructor() {
@@ -21,6 +22,7 @@ class PortfolioApp {
     this.i18n.onChange((lang) => this.renderAll(lang));
     this.i18n.setLang(this.i18n.getLang());
     initScrollReveal();
+    initChessElo();
   }
 
   renderAll(lang) {
